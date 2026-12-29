@@ -1,16 +1,25 @@
-const Input = () => {
-    return(
-        <div>
-            <label>Email</label>
-            <input
-            name="email"
-            id="email"
-            type="email"
-            placeholder="johndoe@gmail.com"
-            //? onchange={handleChange} 
-            />
-        </div>
-    );
+const Input = ({
+  label,
+  name,
+  id,
+  type = "text",
+  placeholder = "type here",
+  handleChange,
+}) => {
+  return (
+    <div>
+      <label>{label}</label>
+      <input
+        name={name}
+        id={id}
+        type={type}
+        placeholder={placeholder}
+        onChange={handleChange}
+
+        //? onchange={handleChange}
+      />
+    </div>
+  );
 };
 
 export default Input;
