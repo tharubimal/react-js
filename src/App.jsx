@@ -2,6 +2,7 @@
 import "./App.css";
 import Counter from "./components/counter";
 import LoginForm from "./components/login-form";
+import RegisterForm from "./components/registerForm";
 import ProductCard from "./components/productCard";
 import UserCard from "./components/userCard";
 
@@ -26,6 +27,9 @@ function App() {
       <br />
       <LoginForm />
       <br />
+      <hr />
+      <RegisterForm />
+
       <hr />
       {/* props:{} => {name:"John Doe" , email:'john@gmail.com'} */}
       {/* user card */}
