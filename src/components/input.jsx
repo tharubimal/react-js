@@ -8,7 +8,7 @@ const Input = ({
 }) => {
   return (
     <div>
-      <label>{label}</label>
+      <label htmlFor={id}>{label}</label>
       <input
         name={name}
         id={id}
