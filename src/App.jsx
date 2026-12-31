@@ -5,8 +5,12 @@ import LoginForm from "./components/login-form";
 import RegisterForm from "./components/registerForm";
 import ProductCard from "./components/productCard";
 import UserCard from "./components/userCard";
+import { useState } from "react";
+import UserList from "./components/userList";
 
 function App() {
+
+  const [show, setShow] = useState(true);
   // let x = 23;
   // let product = {
   //   name: "Product 1",
@@ -40,12 +44,16 @@ function App() {
   return (
     <main>
       <h1>Hello world</h1>
+
+      <hr />
+      <UserList />
       {/* <p>{x}</p>
       <p>{123 + 23}</p>
       <p>123 + 23</p> */}
       <hr />
       <br />
-      <Counter />
+      <button onClick={() => {setShow((prev) => !prev)}}>Toggle Counter</button>
+      {show && <Counter />}
       <br />
       <hr />
       <br />

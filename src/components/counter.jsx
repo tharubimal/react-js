@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 const Counter = () => {
   // useState()
   // const [getter,setter] = useState(initial_value)
@@ -34,7 +34,29 @@ const Counter = () => {
     setCount(0);
   };
 
+  // useEffect(effect, dependencies)
+  //! run after every render and re-render
+  // useEffect(() => {
+  //   console.log("effect: no dependencies array");
+  // });
+
+  //! run only once after the initial render
+  // useEffect(() => {
+  //   console.log("effect: empty dependencies array");
+  // }, []);
+
+  //! run when the specified dependencies change
+  useEffect(() => {
+    console.log("effect: dependencies array with count");
+
+    //* cleanup function
+    return () => {
+      console.log("cleanup function: dependencies array with count");
+    };
+  }, [count]);
+
   console.log("counter re rendered");
+
   return (
     <div>
       <h1>{count}</h1>
